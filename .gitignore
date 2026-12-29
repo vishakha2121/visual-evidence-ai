@@ -49368,12 +49368,3 @@ frontend/.vite/
 *.local
 
 # ================= IDE & OS =================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ================= LOGS & TEMP =================
