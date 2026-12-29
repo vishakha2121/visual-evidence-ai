@@ -39487,35 +39487,3 @@ dist-ssr/
 frontend/dist/
 frontend/build/
 .vite/
-frontend/.vite/
-*.local
-
-# ================= IDE & OS =================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ================= LOGS & TEMP =================
-*.log
-logs/
-tmp/
-temp/
-*.tmp
-*.bak
-# ================= ENVIRONMENT & SECRETS =================
-.env
-.env.local
-.env.*.local
-*.env
-
-# ================= PYTHON / BACKEND =================
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
