@@ -49184,30 +49184,3 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 backend/annotated/*
 !backend/annotated/.gitkeep
-
-# ================= NODE / FRONTEND =================
-node_modules/
-frontend/node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-.pnpm-store/
-dist/
-dist-ssr/
-frontend/dist/
-frontend/build/
-.vite/
-frontend/.vite/
-*.local
-
-# ================= IDE & OS =================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ================= LOGS & TEMP =================
