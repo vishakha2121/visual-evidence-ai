@@ -41986,35 +41986,3 @@ frontend/.vite/
 *.swp
 *.swo
 .DS_Store
-Thumbs.db
-desktop.ini
-
-# ================= LOGS & TEMP =================
-*.log
-logs/
-tmp/
-temp/
-*.tmp
-*.bak
-# ================= ENVIRONMENT & SECRETS =================
-.env
-.env.local
-.env.*.local
-*.env
-
-# ================= PYTHON / BACKEND =================
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-ENV/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
