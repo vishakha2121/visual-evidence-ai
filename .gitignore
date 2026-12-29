@@ -41578,15 +41578,3 @@ desktop.ini
 *.log
 logs/
 tmp/
-temp/
-*.tmp
-*.bak
-# ================= ENVIRONMENT & SECRETS =================
-.env
-.env.local
-.env.*.local
-*.env
-
-# ================= PYTHON / BACKEND =================
-__pycache__/
-s
